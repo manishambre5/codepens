@@ -1,0 +1,23 @@
+.container {
+	padding: 2rem 1rem;
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+.stage {
+	position: relative;
+	height: 120px;
+	display: flex;
+	align-items: center;
+}
+.step {
+	position: absolute;
+	width: 36px;
+	height: 36px;
+	opacity: 0;
+}
+@keyframes footfall {
+	0%, 100% { opacity: 0; }
+	0%, 5% { opacity: 1; }
+	10% { opacity: 0; }
+}
